@@ -9,7 +9,7 @@ See [details](https://www.openhab.org/v2.3/addons/bindings/zwave/thing.html?manu
 
 # Channels
 
-OpenHAB controls the Fibaro Wall Plug Things via their various channels (See the Paper UI screenshot below) :
+The Widget controls the Fibaro Wall Plug Thing via its various channels (See the Paper UI screenshot below) :
 * the "switch_binary" channel (named **Switch** and linked to a Switch item) to switch it on and off.
 * the "sensor_power" channel (named **Sensor (power)** and linked to a Number item) to get the total power consumption.
 * the "meter_kwh" channel (named **Electric meter (kWh)** and linked to a Number item) to get the current power consumption.
