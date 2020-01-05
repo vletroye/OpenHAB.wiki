@@ -5,7 +5,7 @@ This Widget for OpenHAB's HABPanel is designed to control a [Fibaro Wall Plug](h
 
 The Fibaro Wall Plugs being Z-Wave devices, they can be discovered by OpenHAB through the [Z-Wave Bridge](https://www.openhab.org/addons/bindings/zwave). 
 
-See [details]https://www.openhab.org/v2.3/addons/bindings/zwave/thing.html?manufacturer=fibaro&file=fgwpb121_0_0.html) here for the FGWPB-121. I didn't test this model but use the information to test my FGWP-102.
+See [details](https://www.openhab.org/v2.3/addons/bindings/zwave/thing.html?manufacturer=fibaro&file=fgwpb121_0_0.html) here for the FGWPB-121. I didn't test this model but use the information to test my FGWP-102.
 
 # Channels
 
