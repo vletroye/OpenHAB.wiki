@@ -73,7 +73,7 @@ When loading, as mentioned previously, if the label of the Switch must be displa
 
 Similarly, it can take times for the controller to find the items linked to the power consumption and to the LED rings. As soon as all items are found, the Widget display an additional color circle.
 
-[https://i.imgur.com/sdmdPCc.png](Fibaro Loaded)
+![Fibaro Loaded](https://i.imgur.com/sdmdPCc.png)
 
 * The central icon is the button to be clicked to switch on/off the Fibaro Wall Plug.
 * The ring around the icon has the color of the LED Ring. It can also be black, dark grey or light grey as described later.
