@@ -23,6 +23,8 @@ So far, the channels "alarm_power" (**Alarm (power)**) and "meter_watts" (**Elec
 
 # How to configure it
 
+![Fibaro Configuration](https://i.imgur.com/9fopiO5.png)
+
 ## Link with items
 
 Basically, you must configure the Widget to link each channel mentioned above with a matching item. 
@@ -62,8 +64,6 @@ If you want to be prompted for a confirmation when you switch off the wall plug,
 ## Icons
 
 You can select which **Icon** will be displayed as a button to switch on/off the Fibaro Wall Plug and which "**Confirmation Icon**" will be used as a button to confirm you request to switch on/off if you tick the corresponding option presented above.
-
-![Fibaro Configuration](https://i.imgur.com/9fopiO5.png)
 
 # Appearance
 
