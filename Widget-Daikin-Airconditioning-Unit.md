@@ -24,9 +24,9 @@ The Widget controls the Daikin Thing via its various channels (See the Paper UI 
 
 # How to configure it
 
-![Daikin Configuration](https://i.imgur.com/Ktst3uH.png)
-
 ## Link with items
+
+![Daikin Configuration](https://i.imgur.com/Ktst3uH.png)
 
 Basically, you must configure the Widget to link each channel mentioned above with a matching item. 
 
@@ -63,9 +63,13 @@ To rely on the naming convention described above, tick the option "**Use other i
 
 ## Display of Widget's name vs Switch's label
 
+![Daikin Configuration](https://i.imgur.com/K0ETWNL.png)
+
 By default, the Widget will use its own name. To use the label of the 'Power Switch' item instead of its own name, you can tick the option "**Use Daikin Air Conditioning Unit's label**".
 
 By default, the name determined by the parameter here above will not be displayed on the Widget, except if you tick the option "**Display the name on the Widget**". Notice that finding the label of the Switch item can take time. In the meantime, "..." will be displayed if the option here above is not unticked.
+
+If you want to see the value of the various items displayed on the Widget, you can tick the option "Debug Info".
 
 # Appearance
 
