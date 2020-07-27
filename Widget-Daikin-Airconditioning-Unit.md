@@ -5,6 +5,13 @@ This Widget for OpenHAB's HABPanel is designed to control Daikin Air Conditionin
 
 The Daikin Wifi Module can be discovered by OpenHAB through the [Daikin Binding](https://www.openhab.org/addons/bindings/daikin/).
 
+# Installation
+
+* Copy the folder Html\vletroye into your OpenHAB's folder "html"
+  * if openHAB is installed on a Synology [as I did](https://www.beatificabytes.be/install-openhab-2-on-synology): under \\SmartHome\openHAB\conf\html\vletroye\...
+  * if openHAB is installed on a RPI [as I did](https://www.beatificabytes.be/install-java-8-sdk-and-openhab-2-on-raspberry-pi-desktop-for-rpi-4): under /etc/openhab2/html/vletroye/... or \\openHAB2-conf\conf\html\vletroye\...
+* Import the json file Widgets\Daikin Airco\Daikin Airco.widget.json into your HabPanel's Custom Widgets
+
 # Channels
 
 The Widget controls the Daikin Thing via its various channels (See the Paper UI screenshot below) :
