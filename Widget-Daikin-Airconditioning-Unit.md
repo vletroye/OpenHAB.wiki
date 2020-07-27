@@ -77,16 +77,16 @@ If you want to see the value of the various items displayed on the Widget, you c
 
 * The Top-Left button switch on/off the Daikin Air Conditioning Unit.
 * The Knob displays the current mode and target temperature.
-** Auto is from 18°C to 30° C
-** Cooling is from 18°C to 32° C
-** Heating is from 10°C to 32° C
-** No target temperature is displayed with the standard mode Fan and Dehumidification as they are not concerned.
+  * Auto is from 18°C to 30° C
+  * Cooling is from 18°C to 32° C
+  * Heating is from 10°C to 32° C
+  * No target temperature is displayed with the standard mode Fan and Dehumidification as they are not concerned.
 * The house icon and the tree icon are used to display respectively the indoor and outdoor temperatures
 * The first row of 5 icons are respectively to choose the mode Auto, Cooling, Heating, Dehumidification and Fan
 * The second row of icons is to set the fan speed from 1 to 5, on Silence or on Auto
 * The third row of icons is to set the special mode on eco, powerful or air purification.
-** eco and air purification can be combined
-** powerful and air purification can be combined
-** eco is disabled when the standard mode Fan is selected
-** powerful will disable the second row of icons as it overwrite all speed modes.
+  * eco and air purification can be combined
+  * powerful and air purification can be combined
+  * eco is disabled when the standard mode Fan is selected
+  * powerful will disable the second row of icons as it overwrite all speed modes.
 * The last row of icons is to set the direction of the blades
