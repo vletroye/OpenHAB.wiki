@@ -7,6 +7,13 @@ The Fibaro Wall Plugs being Z-Wave devices, they can be discovered by OpenHAB th
 
 See [details](https://www.openhab.org/v2.3/addons/bindings/zwave/thing.html?manufacturer=fibaro&file=fgwpb121_0_0.html) here for the FGWPB-121. I didn't test this model but use the information to test my FGWP-102.
 
+# Installation
+
+* Copy the folder Html\vletroye into your OpenHAB's folder "html"
+  * if openHAB is installed on a Synology [as I did](https://www.beatificabytes.be/install-openhab-2-on-synology): under \\SmartHome\openHAB\conf\html\vletroye\...
+  * if openHAB is installed on a RPI [as I did](https://www.beatificabytes.be/install-java-8-sdk-and-openhab-2-on-raspberry-pi-desktop-for-rpi-4): under /etc/openhab2/html/vletroye/... or \\openHAB2-conf\conf\html\vletroye\...
+* Import the json file Widgets\Fibaro Wall Plug\Fibaro Wall Plug.widget.json into your HabPanel's Custom Widgets
+
 # Channels
 
 The Widget controls the Fibaro Wall Plug Thing via its various channels (See the Paper UI screenshot below) :
