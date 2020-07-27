@@ -1,7 +1,7 @@
 # Introduction
 This Widget for OpenHAB's HABPanel is designed to control Daikin Air Conditioning Units via the module [BRP069B41](https://www.daikin.co.uk/en_gb/products/BRP069B41.html) but should also support BRP072A42, BRP072C42 or BRP15B61.
 
-![Daikin Wifi Module And Online Controller](https://i.imgur.com/HPYDQSa.png)
+![Daikin Wifi Module And Online Controller](https://i.imgur.com/HPYDQSa.png?1)
 
 The Daikin Wifi Module can be discovered by OpenHAB through the [Daikin Binding](https://www.openhab.org/addons/bindings/daikin/).
 
