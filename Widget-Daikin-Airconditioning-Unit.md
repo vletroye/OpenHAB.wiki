@@ -24,7 +24,7 @@ The Widget controls the Daikin Thing via its various channels (See the Paper UI 
 
 # How to configure it
 
-![Daikin Configuration](https://https://i.imgur.com/Ktst3uH.png)
+![Daikin Configuration](https://i.imgur.com/Ktst3uH.png)
 
 ## Link with items
 
